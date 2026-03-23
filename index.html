@@ -1,0 +1,182 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Swaaddesh-html-css-js-project</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+  <header class="header">
+     <div class="container">
+      <nav class="navbar">
+       
+        <div class="logo">
+          <h1>Sw@@ddesh</h1>
+          <span class="tagline">Authentic Bihari Cuisine</span>
+        </div>
+     <ul class="nav-links">
+      <li><a href="#home">Home</a></li>
+      <li><a href="#menu">Menu</a></li>
+      <li><a href="#about">About</a></li>
+      <li><a href="#contact">Contact</a></li>
+     </ul>
+
+     <div class="hamburger">
+  <span></span>
+  <span></span>
+  <span></span>
+</div>
+    
+      </nav>
+     </div>
+  </header>
+
+  <main>
+    <section id="home" class="hero">
+      <div class="hero-content">
+        <h2>Welcome to Swaaddesh</h2>
+        <p>Experience the true flavors of Bihar with our authentic dishes.</p>
+        <div>
+        <a href="#menu" class="btn">Explore Our Menu</a>
+        <a href="#contact" class="btn">Make Reservation</a>
+        </div>
+
+      </div>
+    </section>
+
+    <section id="menu" class="menu">
+       <div class="container">
+        <h2 class="section-title">Our Menu</h2>
+        <p class="section-subtitle">Authentic Flavours of Bihar</p>
+        <hr>
+        
+        <div class="menu-items">
+          <div class="menu-item">
+            <h3>Litti Chokha</h3>
+            <p>Traditional Bihari dish made with roasted wheat balls stuffed with spiced gram flour, served with mashed vegetables.</p>
+            <span class="price">₹249</span>
+          </div>
+          <div class="menu-item">
+            <h3>Sattu Paratha</h3>
+            <p>Whole wheat flatbread stuffed with spiced roasted gram flour, served with yogurt and pickle.</p>
+            <span class="price">₹149</span>
+          </div>
+          <div class="menu-item">
+            <h3>Dal Pitha</h3>
+            <p>Steamed dumplings made from rice flour and stuffed with spiced lentil filling, served with chutney.</p>
+            <span class="price">₹199</span>
+          </div>
+          
+       </div>
+    </section>
+    <section id="about" class="about">
+      <div class="container">
+        <h2 class="section-title2">About Swaaddesh</h2>
+        <div class="about-content">
+          <div class="about-text">
+            <h3>Our Story</h3>
+            <p> Swaaddesh is a popular Bihar-themed restaurant in Patna, known for its traditional village ambiance, decor featuring Madhubani art, and authentic regional cuisine like Litti Chokha, Sattu Paranthas, and Dehati Chicken, offering a unique cultural dining experience with North Indian, Mughlai, Chinese, and other options, popular for both dine-in and delivery. <br>It was founded with a passion for bringing the rich culinary heritage of Bihar to food lovers everywhere. Our chefs use traditional recipes and fresh ingredients to create authentic dishes that capture the essence of Bihari cuisine.</p>
+          </div>
+          <div class="about-image">
+          <img src="images/image2.png" alt="">
+        </div>
+        </div> 
+      </div>
+    </section>
+    <section id="contact" class="contact">
+      <div class="container" >
+        <h2 class="section-title3">Contact Us</h2>
+        <div class="contact-content">
+          <div class="contact-info">
+             <h3>Get in Touch</h3>
+
+
+             <div class="contact-item">
+             <strong>Address:</strong>
+             <p>Boaring Road, Patna, 800013</p>
+              </div>
+              <div class="contact-item">
+             <strong>Phone:</strong>
+             <p>+91 1234567890</p>
+             </div>
+             <div class="contact-item">
+             <strong>Email:</strong>
+             <p>info@swaaddesh.com</p>
+             </div>
+          </div>
+          <div class="contact-form">
+            <h3>Make a Reservation</h3>
+           <form action="">
+            <div class="form-group">
+              <label for="name">Name:</label>
+              <input type="text" id="name" name="name" required>
+              </div>
+
+              <div class="form-group">
+              <label for="email">email:</label>
+              <input type="email" id="email" name="email" required>
+              </div>
+
+              <div class="form-group">
+              <label for="phone">phone:</label>
+              <input type="phone" id="phone" name="phone" required>
+              </div>
+
+               <div class="form-group">
+              <label for="date">Reservation Date:</label>
+              <input type="date" id="date" name="date" required>
+              </div>
+
+               <div class="form-group">
+              <label for="time">Time:</label>
+              <select name="time" id="time" required>
+                <option value="">Select Time</option>
+                <option value="12:00 PM">12:00 PM</option>
+                <option value="1:00 PM">1:00 PM</option>
+                <option value="2:00 PM">2:00 PM</option>
+                <option value="7:00 PM">7:00 PM</option>
+                <option value="8:00 PM">8:00 PM</option>
+                <option value="9:00 PM">9:00 PM</option>
+              </select>
+              </div>
+
+                <div class="form-group">
+              <label for="guests">No of Guests:</label>
+              <select name="guests" id="guests" required>
+                <option value="">Select Guests</option>
+                <option value="1">1 Guests</option>
+                 <option value="2">2 Guests</option>
+                 <option value="3">3 Guests</option>
+                 <option value="4">4 Guests</option>
+                <option value="5">5 Guests</option>
+                 <option value="5+">5+ Guests</option>
+              </select>
+              </div>
+
+              <div class="form-group">
+              <label for="message">Special Request:</label>
+              <textarea id="message" name="message" rows="4"></textarea>
+              </div>
+
+              <button type="submit" class="btn">Submit Reservation</button>
+
+           </form>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <script>
+  const hamburger = document.querySelector(".hamburger");
+  const navLinks = document.querySelector(".nav-links");
+
+  hamburger.addEventListener("click", () => {
+    hamburger.classList.toggle("active");
+    navLinks.classList.toggle("active");
+  });
+</script>
+
+</body>
+</html>
